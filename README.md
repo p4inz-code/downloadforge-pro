@@ -140,3 +140,13 @@ node tests/five_layer_proof.js
 - **Community Discord**: [discord.gg/8UKt8s5FbW](https://discord.gg/8UKt8s5FbW)
 - **Repository**: [github.com/p4inz-code/downloadforge-pro](https://github.com/p4inz-code/downloadforge-pro)
 - **License**: ISC
+
+## More from P4INZ
+
+- [Kanvaz](https://atharvapatil.tech/kanvaz/): Your references, connected.
+- [BeamDrop](https://atharvapatil.tech/beamdrop/): Send files to your phone over your own Wi-Fi.
+- [MINK](https://atharvapatil.tech/projects/mink/): A programming language that compiles to one native Windows .exe.
+- [Project Ascent](https://atharvapatil.tech/ascent/): A climber, a rotten tower, and levels that re-roll every time you die.
+- [Painz Browser](https://atharvapatil.tech/painz-browser/): A browser that keeps quiet.
+
+All projects are on [atharvapatil.tech/work](https://atharvapatil.tech/work/), the portfolio is [atharvapatil.tech](https://atharvapatil.tech/), the code is at [github.com/p4inz-code](https://github.com/p4inz-code) and email is [atharva.patil.cg@gmail.com](mailto:atharva.patil.cg@gmail.com).
